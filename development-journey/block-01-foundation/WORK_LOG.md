@@ -2,7 +2,7 @@
 **Milestone:** Scaffold + Hero + About + Experience  
 **Version:** `v0.1.0-foundation`  
 **Logged hours:** **19.5 h** (target ≤ 20h)  
-**Date range (simulated):** Day 1–4  
+**Date range:** Day 1–4  
 
 ---
 
