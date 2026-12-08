@@ -2,7 +2,7 @@
 **Milestone:** Block 1 + Projects + Skills + Certifications + Contact + Motion  
 **Version:** `v0.2.0-features`  
 **Logged hours:** **19.0 h** (target ≤ 20h)  
-**Date range (simulated):** Day 5–9  
+**Date range :** Day 5–9  
 **Builds on:** `block-01-foundation` (`v0.1.0-foundation`) — this folder contains **all** Block 1 code plus new work.
 
 ---
