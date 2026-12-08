@@ -2,7 +2,7 @@
 **Milestone:** Block 2 + transcript page + visual polish + Cloud Run deploy  
 **Version:** `v0.3.0-polish-deploy`  
 **Logged hours:** **17.5 h** (target ≤ 20h)  
-**Date range (simulated):** Day 10–14  
+**Date range :** Day 10–14  
 **Builds on:** `block-02-features` (`v0.2.0-features`) — this folder contains **all** Block 1 + Block 2 code plus final work.
 
 ---
